@@ -1,0 +1,12 @@
+{
+  "name": "anon-ecommerce-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Anon - An eCommerce Website",
+  "scripts": {
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "^39.0.0"
+  }
+}
